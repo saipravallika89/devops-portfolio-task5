@@ -121,6 +121,8 @@ Add your screenshots inside a folder named screenshots in your repository.
 
 
  Github pages deployed url  : https://saipravallika89.github.io/devops-portfolio-task5/
+
+ 
  📚 Key Learnings
 
 - Understanding Git and GitHub workflows.
