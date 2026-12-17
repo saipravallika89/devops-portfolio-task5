@@ -120,7 +120,7 @@ Add your screenshots inside a folder named screenshots in your repository.
 ![GitHub Pages Deployment](screenshots/github-pages-deployed.png)
 
 
- Github pages deployed url  : https://saipravallika89.github.io/devops-portfolio-task5/
+ Github pages deployed url (Live website)  : https://saipravallika89.github.io/devops-portfolio-task5/
 
  
  📚 Key Learnings
