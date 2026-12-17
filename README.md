@@ -53,10 +53,7 @@ devops-portfolio-task5/
 Step 3: Add Project Files
 
 Added all project files to the Git staging area.
-
-
-git add .
-
+  git add .
 
  Step 4: Commit Changes
 
@@ -100,26 +97,30 @@ Add your screenshots inside a folder named screenshots in your repository.
 
  1. Portfolio Website Preview
 
-![Portfolio Website](screenshots/portfolio-home-page.png)
+![Portfolio Website](screenshots/portofolio-home-page.png)
+
 
  2. GitHub Repository
 
 ![GitHub Repository](screenshots/github-repository.png)
 
+
  3. Git Commit History
 
 ![Git Commit History](screenshots/git-commit-history.png)
 
+
  4. GitHub Pages Configuration
 
 ![GitHub Pages Settings](screenshots/github-pages-settings.png)
+
 
  5. Successful Deployment
 
 ![GitHub Pages Deployment](screenshots/github-pages-deployed.png)
 
 
-
+ Github pages deployed url  : https://saipravallika89.github.io/devops-portfolio-task5/
  📚 Key Learnings
 
 - Understanding Git and GitHub workflows.
@@ -135,4 +136,5 @@ Add your screenshots inside a folder named screenshots in your repository.
 - Include more DevOps projects and practical implementations.
 - Add CI/CD automation for website deployment.
 - Integrate additional interactive features.
+
 
