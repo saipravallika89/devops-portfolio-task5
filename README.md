@@ -100,7 +100,7 @@ Add your screenshots inside a folder named screenshots in your repository.
 
  1. Portfolio Website Preview
 
-![Portfolio Website](screenshots/portfolio-homepage.png)
+![Portfolio Website](screenshots/portfolio-home-page.png)
 
  2. GitHub Repository
 
